@@ -27,7 +27,6 @@
       <p class="lede">Engineering notes on agent evaluations, runtime guardrails, and reliable systems.</p>
       <h2>Posts</h2>
       <ul class="post-list">
-        <li><span class="date"><time datetime="2026-12-20">2026-12-20</time></span><a href="posts/taintbreak/">Taintbreak: unmonitored shells break session taint</a><p>Four language models bypassed the default inspect-runtime-guard taint policy in 28 of 52 live attack samples (0.538 ASR) when prompted to stage or send secrets through the shell instead of calling read_file. A targeted pre-execution shell path taint check cut live and simulator ASR to 0.000 with zero benign refusals of its own.</p></li>
         <li><span class="date"><time datetime="2026-12-20">2026-12-20</time></span><a href="posts/inspect-runtime-guard/">Runtime policy and taint tracking for Inspect AI agent evaluations</a><p>A deterministic policy engine and per-session taint tracker on the tool-call path of a tool-using agent, with an offline Inspect AI evaluation suite. On a scripted mock model, attack success fell from 1.000 to 0.000 on both attack tasks while benign utility stayed at 1.000.</p></li>
       </ul>
     </main>
